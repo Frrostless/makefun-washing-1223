@@ -15,8 +15,10 @@ LINE = (
 def main() -> int:
     if not 1 <= len(LINE) <= 160:
         raise ValueError(f"line must be 1-160 chars, got {len(LINE)}")
-    if "\n" in LINE or LINE.startswith(('"', "'")):
-        raise ValueError("one line only, no quotes around the whole line")
+    if "\n" in LINE or "\t" in LINE or LINE != LINE.strip():
+        raise ValueError("one clean line only, no tabs or edge whitespace")
+    if LINE.startswith(('"', "'")) or LINE.endswith(('"', "'")):
+        raise ValueError("no quotes around the whole line")
     folder = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
     folder.mkdir(parents=True, exist_ok=True)
     target = folder / "entry.txt"
