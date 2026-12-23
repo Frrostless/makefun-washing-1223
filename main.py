@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""The washing machine silences the sock that slapped its door at spin speed."""
+"""The washing machine holds one sock hostage for a long-promised filter clean."""
 
 import os
 import sys
 from pathlib import Path
 
-TITLE = "47 Slaps at 1,200 RPM, One Sock Silenced"
+TITLE = "Striped Sock Held Until the Filter Gets Cleaned"
 LINE = (
-    "At 1,200 rpm your left sock slapped my door 47 times, so I tucked it "
-    "into my rubber seal where the right one can finally hear itself think."
+    "I am holding your striped sock behind my rubber seal until you clean "
+    "my filter, a job you have solemnly promised me every month since March."
 )
 
 
