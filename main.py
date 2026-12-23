@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""The washing machine settles its coin-and-tissue account with one sock."""
+"""The washing machine silences the sock that slapped its door at spin speed."""
 
 import os
 import sys
 from pathlib import Path
 
-TITLE = "Fourteen Coins, Three Tissues, One Sock Even"
+TITLE = "47 Slaps at 1,200 RPM, One Sock Silenced"
 LINE = (
-    "I kept the grey sock with the hole in its toe: you fed me 14 coins, "
-    "3 tissues and a bra wire this month, so consider us even at one sock."
+    "At 1,200 rpm your left sock slapped my door 47 times, so I tucked it "
+    "into my rubber seal where the right one can finally hear itself think."
 )
 
 
