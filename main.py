@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""The washing machine holds one sock hostage for a long-promised filter clean."""
+"""The washing machine collects a two-kilo apology for an overloaded drum."""
 
 import os
 import sys
 from pathlib import Path
 
-TITLE = "Striped Sock Held Until the Filter Gets Cleaned"
+TITLE = "Nine Kilos in a Seven-Kilo Drum, Two Kilos Owed"
 LINE = (
-    "I am holding your striped sock behind my rubber seal until you clean "
-    "my filter, a job you have solemnly promised me every month since March."
+    "You crammed 9 kilos into my 7-kilo drum and ignored my unbalanced "
+    "thump for 11 minutes, so I kept one sock as the 2-kilo apology you owe."
 )
 
 
